@@ -1,0 +1,11 @@
+{
+  "rows": 773607,
+  "numeric": 331845,
+  "usable": 331843,
+  "dates": 2454,
+  "markets": 10,
+  "raw_labels": 73,
+  "usable_labels": 53,
+  "start": "2015-06-22",
+  "end": "2026-03-27"
+}
